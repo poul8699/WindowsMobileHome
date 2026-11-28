@@ -1,13 +1,13 @@
-# Windows Mobile Home 0.4.17 — предварительная сборка
+# Windows Mobile Home 0.4.17 — prerelease
 
-## Изменения
-- SPB Shell 3D: плавный переход из карусели к выбранному рабочему столу; выравнивание и приближение панели.
-- Вертикальный наклон карусели ограничен ±45°, горизонтальное вращение и поворот двумя пальцами сохранены.
-- Color Glass: более контрастные и насыщенные градиенты, выраженные глянцевые блики.
-- Сохранены Windows Mobile Today, Xperia X1/X2, Samsung Home, TileWave, общие иконпаки и настройки профилей.
+## Changes
+- SPB Shell 3D: smooth transition from the carousel to the selected desktop, with panel alignment and zoom.
+- Vertical carousel tilt is limited to ±45°; horizontal rotation and two-finger rotation are retained.
+- Color Glass: higher-contrast, more saturated gradients and pronounced glossy highlights.
+- Windows Mobile Today, Xperia X1/X2, Samsung Home, TileWave, shared icon packs and profile settings are retained.
 
-## Установка
-Android 6.0+ по манифесту; совместимость зависит от устройства. Установка поверх предыдущей версии возможна при совпадающей подписи.
+## Installation
+Android 6.0+ according to the manifest; compatibility depends on the device. Updating over the previous version is possible with a matching signing certificate.
 
-## Статус
-Предварительная версия. APK предоставлен автором проекта. Совместимость и работа на конкретных устройствах требуют проверки. Ключ подписи и исходный код не публикуются.
+## Status
+Prerelease. APK supplied by the project author. Compatibility and behavior on individual devices require testing. Signing keys and source code are not published.

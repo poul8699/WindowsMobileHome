@@ -1,46 +1,47 @@
 # Windows Mobile Home
 
-Независимый проект по сохранению истории мобильных интерфейсов: визуальных решений, способов организации рабочего стола, виджетов и анимаций, характерных для лаунчеров разных эпох. Мы воссоздаём эти интерфейсы в виде работающих домашних экранов для Android, чтобы ими можно было пользоваться и на современных устройствах.
+**English** | [Русский](README_RU.md)
 
-Проект не эмулирует Windows Mobile и не запускает старые приложения Windows CE. Это новые реализации интерфейсов, вдохновлённые Windows Mobile Today, Sony Ericsson Xperia X1/X2, Samsung Omnia II TouchWiz и SPB Mobile Shell / Shell 3D.
+An independent project dedicated to preserving the history of mobile interfaces: visual design, home screen organization, widgets and animations from launchers of different eras. We recreate these interfaces as functional Android home screens so they can still be used on modern devices.
 
-**Текущая версия в разработке: 0.4.17.** [Загрузки и релизы](https://github.com/poul8699/WindowsMobileHome/releases) · [Сообщить об ошибке](https://github.com/poul8699/WindowsMobileHome/issues)
+The project does not emulate Windows Mobile or run old Windows CE applications. These are new implementations inspired by Windows Mobile Today, Sony Ericsson Xperia X1/X2, Samsung Omnia II TouchWiz, and SPB Mobile Shell / Shell 3D.
 
+**Current development version: 0.4.17.** [Downloads and releases](https://github.com/poul8699/WindowsMobileHome/releases) · [Report an issue](https://github.com/poul8699/WindowsMobileHome/issues)
 
-## Загрузки / Downloads
+## Downloads
 
-| Приложение | Версия | Релиз |
+| Application | Version | Release |
 | --- | --- | --- |
-| Windows Mobile Home | 0.4.17 | [APK и SHA-256](https://github.com/poul8699/WindowsMobileHome/releases/tag/v0.4.17) |
-| Windows Media Player Mobile | 0.2.2 | [APK и SHA-256](https://github.com/poul8699/WindowsMobileHome/releases/tag/wmp-v0.2.2) |
+| Windows Mobile Home | 0.4.17 | [APK and SHA-256](https://github.com/poul8699/WindowsMobileHome/releases/tag/v0.4.17) |
+| Windows Media Player Mobile | 0.2.2 | [APK and SHA-256](https://github.com/poul8699/WindowsMobileHome/releases/tag/wmp-v0.2.2) |
 
-Windows Media Player Mobile — отдельное приложение проекта. Лаунчер умеет взаимодействовать с ним через музыкальные виджеты; сторонние плееры поддерживаются через Android MediaSession в пределах доступных разрешений. Установка плеера не обязательна для использования домашнего экрана.
+Windows Media Player Mobile is a separate application within the project. The launcher interacts with it through music widgets; third-party players are supported through Android MediaSession, subject to available permissions. Installing the player is optional for using the home screen.
 
-Оба релиза являются предварительными. APK предоставлены автором проекта; публикация не означает подтверждение работы на всех Android-устройствах.
+Both releases are prereleases. APKs are supplied by the project author; publication does not establish compatibility with every Android device.
 
-## Галерея
+## Gallery
 
-Здесь собраны 38 изображений интерфейсов и ресурсов. Реконструкции по исходникам, кадры браузерного тестового режима и исторические миниатюры подписаны отдельно; они не заменяют реальные скриншоты с Android.
+The gallery contains 38 images of interfaces and assets. Source-based reconstructions, browser test captures and historical thumbnails are identified separately; they are not substitutes for Android device screenshots.
 
 ### Windows Mobile
 
-Восемь классических тем. Реконструкции по исходникам 0.4.17, с оригинальной графикой и цветами.
+Eight classic themes. Reconstructions based on the 0.4.17 source, using the original graphics and colors.
 
-<img src="gallery/wm-green.jpg" width="180" alt="Зелёная"> | <img src="gallery/wm-turquoise.jpg" width="180" alt="Бирюзовая"> | <img src="gallery/wm-red.jpg" width="180" alt="Красная"> | <img src="gallery/wm-blue.jpg" width="180" alt="Синяя">
+<img src="gallery/wm-green.jpg" width="180" alt="Green"> | <img src="gallery/wm-turquoise.jpg" width="180" alt="Turquoise"> | <img src="gallery/wm-red.jpg" width="180" alt="Red"> | <img src="gallery/wm-blue.jpg" width="180" alt="Blue">
 :---: | :---: | :---: | :---:
-Зелёная | Бирюзовая | Красная | Синяя
+Green | Turquoise | Red | Blue
 
-<img src="gallery/wm-gray.jpg" width="180" alt="Серо-чёрная"> | <img src="gallery/wm-blue-classic.jpg" width="180" alt="Blue Classic"> | <img src="gallery/wm-blue-light.jpg" width="180" alt="Blue Light"> | <img src="gallery/wm-white.jpg" width="180" alt="White Classic">
+<img src="gallery/wm-gray.jpg" width="180" alt="Gray / black"> | <img src="gallery/wm-blue-classic.jpg" width="180" alt="Blue Classic"> | <img src="gallery/wm-blue-light.jpg" width="180" alt="Blue Light"> | <img src="gallery/wm-white.jpg" width="180" alt="White Classic">
 :---: | :---: | :---: | :---:
-Серо-чёрная | Blue Classic | Blue Light | White Classic
+Gray / black | Blue Classic | Blue Light | White Classic
 
 ### Samsung Home / TouchWiz 2.0
 
-Реконструкции трёх рабочих столов, вариантов обоев и меню Omnia II по исходникам.
+Source-based reconstructions of the three home screens, wallpaper options and Omnia II menu.
 
-<img src="gallery/samsung-home-green.jpg" width="180" alt="Home · Green Smoke"> | <img src="gallery/samsung-calendar.jpg" width="180" alt="Календарь и уведомления"> | <img src="gallery/samsung-music.jpg" width="180" alt="Часы и музыка"> | <img src="gallery/samsung-home-lake.jpg" width="180" alt="Home · Lake">
+<img src="gallery/samsung-home-green.jpg" width="180" alt="Home · Green Smoke"> | <img src="gallery/samsung-calendar.jpg" width="180" alt="Calendar and notifications"> | <img src="gallery/samsung-music.jpg" width="180" alt="Clock and music"> | <img src="gallery/samsung-home-lake.jpg" width="180" alt="Home · Lake">
 :---: | :---: | :---: | :---:
-Home · Green Smoke | Календарь и уведомления | Часы и музыка | Home · Lake
+Home · Green Smoke | Calendar and notifications | Clock and music | Home · Lake
 
 <img src="gallery/samsung-home-sunset.jpg" width="180" alt="Home · Sunset"> | <img src="gallery/samsung-home-coast.jpg" width="180" alt="Home · Coast"> | <img src="gallery/samsung-menu.jpg" width="180" alt="Main menu">
 :---: | :---: | :---:
@@ -48,7 +49,7 @@ Home · Sunset | Home · Coast | Main menu
 
 ### Xperia X2
 
-Встроенные миниатюры панелей; некоторые отражают более ранний дизайн.
+Bundled panel thumbnails; some show earlier designs.
 
 <img src="gallery/tilewave.jpg" width="180" alt="TileWave"> | <img src="gallery/today.jpg" width="180" alt="Windows Mobile Today"> | <img src="gallery/city.jpg" width="180" alt="Pixel City"> | <img src="gallery/night.jpg" width="180" alt="Pixel City legacy">
 :---: | :---: | :---: | :---:
@@ -60,134 +61,131 @@ Growing Panel | SlideView
 
 ### SPB Shell 3D
 
-Кадры браузерного тестового режима SPB с демонстрационными данными.
+Captures from the SPB browser test mode with demo data.
 
 <img src="gallery/spb-color-home.jpg" width="180" alt="Color Glass"> | <img src="gallery/spb-black-home.jpg" width="180" alt="Black Glossy"> | <img src="gallery/spb-blue-home.jpg" width="180" alt="Blue"> | <img src="gallery/spb-steel-home.jpg" width="180" alt="Steel">
 :---: | :---: | :---: | :---:
 Color Glass | Black Glossy | Blue | Steel
 
-<img src="gallery/spb-professional-home.jpg" width="180" alt="Professional"> | <img src="gallery/spb-natural-home.jpg" width="180" alt="Natural"> | <img src="gallery/spb-black-classic.jpg" width="180" alt="Black"> | <img src="gallery/spb-carousel.jpg" width="180" alt="3D-карусель">
+<img src="gallery/spb-professional-home.jpg" width="180" alt="Professional"> | <img src="gallery/spb-natural-home.jpg" width="180" alt="Natural"> | <img src="gallery/spb-black-classic.jpg" width="180" alt="Black"> | <img src="gallery/spb-carousel.jpg" width="180" alt="3D carousel">
 :---: | :---: | :---: | :---:
-Professional | Natural | Black | 3D-карусель
+Professional | Natural | Black | 3D carousel
 
-<img src="gallery/spb-weather.jpg" width="180" alt="Погода"> | <img src="gallery/spb-people.jpg" width="180" alt="Контакты"> | <img src="gallery/spb-clock.jpg" width="180" alt="Часы"> | <img src="gallery/spb-programs.jpg" width="180" alt="Программы">
+<img src="gallery/spb-weather.jpg" width="180" alt="Weather"> | <img src="gallery/spb-people.jpg" width="180" alt="Contacts"> | <img src="gallery/spb-clock.jpg" width="180" alt="Clock"> | <img src="gallery/spb-programs.jpg" width="180" alt="Programs">
 :---: | :---: | :---: | :---:
-Погода | Контакты | Часы | Программы
+Weather | Contacts | Clock | Programs
 
-### Xperia X1 и Pixel City
+### Xperia X1 and Pixel City
 
-Исходная графика оформления, не скриншоты.
+Original theme graphics, not screenshots.
 
-<img src="gallery/x1-sony1.jpg" width="180" alt="Sony Ericsson 1"> | <img src="gallery/x1-sony2.jpg" width="180" alt="Sony Ericsson 2"> | <img src="gallery/x1-today.jpg" width="180" alt="Microsoft Today"> | <img src="gallery/pixel-day.jpg" width="180" alt="Pixel City · День">
+<img src="gallery/x1-sony1.jpg" width="180" alt="Sony Ericsson 1"> | <img src="gallery/x1-sony2.jpg" width="180" alt="Sony Ericsson 2"> | <img src="gallery/x1-today.jpg" width="180" alt="Microsoft Today"> | <img src="gallery/pixel-day.jpg" width="180" alt="Pixel City · Day">
 :---: | :---: | :---: | :---:
-Sony Ericsson 1 | Sony Ericsson 2 | Microsoft Today | Pixel City · День
+Sony Ericsson 1 | Sony Ericsson 2 | Microsoft Today | Pixel City · Day
 
-<img src="gallery/pixel-night.jpg" width="180" alt="Pixel City · Ночь">
+<img src="gallery/pixel-night.jpg" width="180" alt="Pixel City · Night">
 :---:
-Pixel City · Ночь
+Pixel City · Night
 
-## Темы и поддерживаемые интерфейсы (12)
 
-Доступные оформления:
+## Themes and supported interfaces (12)
 
-- Пять классических цветовых вариантов: зелёный, бирюзовый, красный, синий и серо-чёрный.
-- Windows Mobile Blue — Classic, Blue — Light и White — Classic.
-- Sony Ericsson Xperia X1 (2008) и XPERIA X2 (2009) с собственными панелями.
-- Samsung TouchWiz 2.0 — Omnia II I8000 (2009): рабочие столы, Widget Manager, Main menu, экран блокировки и 3D Media Gate.
-- SPB Shell 3D 0.10 как самостоятельная тема, панель X2 или альтернативный рабочий стол других тем.
+Available themes:
 
-## Xperia X1 и X2
+- Five classic color schemes: green, turquoise, red, blue and gray/black.
+- Windows Mobile Blue — Classic, Blue — Light and White — Classic.
+- Sony Ericsson Xperia X1 (2008) and Xperia X2 (2009), with their own panels.
+- Samsung TouchWiz 2.0 — Omnia II I8000 (2009): home screens, Widget Manager, Main menu, lock screen and 3D Media Gate.
+- SPB Shell 3D 0.10 as a standalone theme, an X2 panel or an alternative home screen for other themes.
 
-X-Panels воспроизводит принцип переключения между самостоятельными интерфейсами, а не просто замену фонового изображения.
+## Xperia X1 and X2
 
-- X1: Microsoft Today, Sony Ericsson 1/2, 3D Fish, Media Xperience, XPERIA Media Player, Google и две пользовательские панели.
-- X2: TileWave, YouTube, Telegram, Growing Panel, Pixel City, Windows Mobile Today, Google, Pixel City (legacy), SlideView и SPB Shell 3D.
-- Panel Manager, расписание переключения панелей, город для погоды, настройки дневного и ночного освещения Pixel City.
-- SlideView: история звонков, сообщения, календарь, медиа и панели; назначение приложений для нужных разделов.
+X-Panels recreates the idea of switching between independent interfaces rather than simply changing the wallpaper.
+
+- X1: Microsoft Today, Sony Ericsson 1/2, 3D Fish, Media Xperience, XPERIA Media Player, Google and two custom panels.
+- X2: TileWave, YouTube, Telegram, Growing Panel, Pixel City, Windows Mobile Today, Google, Pixel City (legacy), SlideView and SPB Shell 3D.
+- Panel Manager, scheduled panel switching, weather city selection, and day/night lighting settings for Pixel City.
+- SlideView: call history, messages, calendar, media and panels; assign apps to the relevant sections.
 
 ## Samsung Home / TouchWiz 2.0
 
-Отдельный домашний экран в стилистике Samsung Omnia II: три перелистываемых рабочих стола, часы, календарь, уведомления, музыкальный виджет, панель ярлыков и Widget Manager. Сохраняются традиционные графические элементы, оформление меню программ и варианты обоев. 3D Media Gate реализован как объёмный куб с шестью гранями для медиа и приложений.
+A separate home screen inspired by the Samsung Omnia II: three swipeable desktops, clocks, calendar, notifications, music widget, shortcut bar and Widget Manager. Traditional graphic elements, the application menu style and wallpaper options are retained. 3D Media Gate is implemented as a six-sided cube for media and applications.
 
-## TileWave — объёмный интерфейс
+## TileWave — a three-dimensional interface
 
-Плитки с живой геометрией и регулируемым внутренним свечением.
+Tiles with animated geometry and configurable internal lighting.
 
-- Разделённая нижняя область: четыре отдельных блока вместо одной большой RSS-плитки.
-- Плавная пульсация и меняющийся рельеф; регулируемые высота, изменчивость толщины и общая толщина 100–400%.
-- Скорость фоновой пульсации 10–100%; в калькуляторе рельеф и пульсация отключены.
-- Постоянный Glow, яркое внутреннее ядро прослойки с отдельными параметрами цвета, насыщенности, яркости, контраста и толщины.
-- Искры и волны от касаний, зарядки, уведомлений и периодических событий; независимые настройки и отключение эффектов.
-- Стабильный порядок перекрытия рядов, анимации приближения и проявления интерфейсов из темноты.
+- Split bottom area: four independent blocks instead of one large RSS tile.
+- Smooth pulsing and changing relief; adjustable height, thickness variation and overall thickness from 100% to 400%.
+- Background pulse speed from 10% to 100%; relief variation and pulsing are disabled in the calculator.
+- Continuous glow and a bright inner core within the colored layer, with separate color, saturation, brightness, contrast and thickness controls.
+- Sparks and waves triggered by touch, charging, notifications and periodic events; independently configurable and optional effects.
+- Stable row occlusion order, zoom animations and interfaces that fade in from darkness.
 
 ## SPB Shell 3D
 
-Рабочие столы с объёмной каруселью, виджетами и жестами.
+Home screens with a three-dimensional carousel, widgets and gestures.
 
-- Горизонтальное вращение карусели, вертикальный наклон ±45°, поворот двумя пальцами вокруг третьей оси.
-- Выбор стола с плавным выравниванием, приближением и переходом к живому интерфейсу.
-- Color Glass — насыщенные цветные глянцевые панели; Black Glossy — тёмное глянцевое оформление.
-- Добавление, переименование, перестановка и удаление панелей, папки и виджеты; масштаб иконок 70–135%.
-- Часы, погода, фотографии, контакты, приложения, глобус и музыкальный виджет.
-- Общие иконпаки с основным лаунчером, без повторного хранения 3 332 изображений.
+- Horizontal carousel rotation, vertical tilt limited to ±45°, and two-finger rotation around the third axis.
+- Select a desktop with smooth alignment, zoom and transition to the live interface.
+- Color Glass — saturated, colorful glossy panels; Black Glossy — dark glossy styling.
+- Add, rename, rearrange and remove panels, use folders and widgets; icon scale from 70% to 135%.
+- Clocks, weather, photos, contacts, applications, globe and music widget.
+- Shared icon packs with the main launcher, avoiding duplicate storage of 3,332 images.
 
-## Персонализация и профили
+## Personalization and profiles
 
-Настройка не только цвета, но и состава и геометрии интерфейса.
+Customization covers the layout and geometry of the interface as well as color.
 
-- Панель ярлыков сверху или снизу, число рядов, настройка масштаба иконок, пользовательские ярлыки.
-- Семь встроенных паков: Magnum Dark, Cyclop 3G, Sony Ericsson, Vista, XP, Retribution, Icon Pac 2; поддержка обнаруживаемых внешних паков.
-- Свои обои, системные обои Android, дополнительные слои, PNG-рамки, флажок Пуск, цвет и прозрачность панелей, блики и Glow.
-- Theme FX — декоративные элементы рамки и действия; отдельные настройки оформления.
-- Профили: сохранение, дублирование, восстановление, импорт и экспорт .wmprofile.zip.
-- Автоматическая, портретная и ландшафтная ориентация; отдельные настройки геометрии.
+- Top or bottom shortcut bar, configurable row count, icon scale and custom shortcuts.
+- Seven bundled icon packs: Magnum Dark, Cyclop 3G, Sony Ericsson, Vista, XP, Retribution and Icon Pac 2; support for discoverable external packs.
+- Custom wallpapers, Android system wallpapers, additional layers, PNG frames, Start flag, panel color and opacity, highlights and glow.
+- Theme FX — decorative frame elements and actions; separate appearance settings.
+- Profiles: save, duplicate, restore, import and export `.wmprofile.zip` files.
+- Automatic, portrait and landscape orientation; separate geometry settings.
 
-## Мультимедиа и повседневные задачи
+## Multimedia and everyday use
 
-Android-приложения остаются доступными через привычную ретро-оболочку.
+Android applications remain accessible through the familiar retro interface.
 
-- Меню Пуск, список программ, настройки, поиск, ярлыки и раздел игр.
-- Аналоговые и цифровые часы, музыкальный виджет, четыре фотографии, панель ярлыков и видеовиджет YouTube.
-- Управление Windows Media Player проекта и сторонними плеерами через Android MediaSession; доступ к уведомлениям может потребоваться.
-- Управление музыкой без обязательного открытия окна плеера; поддержка зависит от доступной медиасессии и состояния проигрывателя.
-- Импорт ярлыков игр из выбранной резервной копии Nova Launcher; импорт не устанавливает сами игры.
+- Start menu, application list, settings, search, shortcuts and games section.
+- Analog and digital clocks, music widget, four photos, shortcut bar and YouTube video widget.
+- Control the project's Windows Media Player and third-party players via Android MediaSession; notification access may be required.
+- Music controls without necessarily opening the player window; support depends on the available media session and playback state.
+- Import game shortcuts from a selected Nova Launcher backup; this does not install the games themselves.
 
-## Как реализован проект
+## Implementation
 
-- **Windows Mobile Today и Xperia:** собственная Android-реализация на Java. Внешний вид и компоновка исторических экранов воссоздаются с использованием графических ресурсов; ярлыки, календарь и системные действия адаптированы к Android.
-- **Samsung Home:** рабочие столы и меню реализованы в основном Android-интерфейсе. 3D Media Gate использует отдельную геометрию шести граней, кватернионное вращение и перспективную проекцию (`OmniaCube3D`).
-- **SPB:** наша веб-реализация SPB 0.10 (HTML/CSS/JavaScript) интегрирована через локальный WebView (`SpbDesktop`). Мост `SpbBridge` соединяет её с Android, а `SpbNativeRing` рисует карусель на аппаратно ускоренном Canvas с кэшированными текстурами и перспективными матрицами. Это не запуск оригинального бинарника SPB под Android.
-- **Общие ресурсы:** семь наборов иконок хранятся в одном экземпляре и используются основным лаунчером и SPB. Настройки оформления и профили отделены от ресурсов.
-- **Системные функции:** приложение регистрируется как Android HOME. Интеграция с музыкальными проигрывателями использует медиасессии и механизм взаимодействия с нашим WMP. Набор доступных функций зависит от разрешений и версии Android.
+- **Windows Mobile Today and Xperia:** a custom Android implementation in Java. Historical screen layouts and appearance are recreated using graphical assets; shortcuts, calendar and system actions are adapted to Android.
+- **Samsung Home:** desktops and menus are implemented in the main Android interface. 3D Media Gate uses separate six-face geometry, quaternion rotation and perspective projection (`OmniaCube3D`).
+- **SPB:** our SPB 0.10 web implementation (HTML/CSS/JavaScript) is integrated through a local WebView (`SpbDesktop`). `SpbBridge` connects it to Android, while `SpbNativeRing` draws the carousel on a hardware-accelerated Canvas using cached textures and perspective matrices. The original SPB binary is not being executed on Android.
+- **Shared assets:** seven icon packs are stored once and used by both the main launcher and SPB. Appearance settings and profiles are kept separate from assets.
+- **System integration:** the app registers as an Android HOME application. Music player integration uses media sessions and the project's WMP communication mechanism. Available features depend on permissions and Android version.
 
-## Производительность
+## Performance
 
-Настройки рендера и эффектов.
+Rendering and effects settings include:
 
-- Кэширование лицевых поверхностей плиток, объединение боковых слоёв, облегчённые Glow и геометрия.
-- Настраиваемые 15–30 FPS в покое и экономичный режим движения TileWave; возможность отключить тяжёлые эффекты.
-- Кэшированные текстуры карусели SPB, аппаратная отрисовка, остановка фонового рендера основного лаунчера при работе SPB.
-- Реальный FPS и нагрев зависят от устройства; версия 0.4.17 пока не подтверждена тестом на телефоне.
+- Cached tile fronts, combined side layers, lightweight glow and simplified geometry.
+- Configurable idle frame rate of 15–30 FPS, economical TileWave motion mode and the option to disable expensive effects.
+- Cached SPB carousel textures, hardware rendering and suspension of the main launcher's background rendering while SPB is active.
+- Actual FPS and heat depend on the device; version 0.4.17 has not yet been confirmed by device testing.
 
-## Установка и сборка
+## Installation and building
 
-Минимальная версия Android по манифесту сборки — Android 6.0 (API 23); target SDK 32. Совместимость конкретных функций зависит от версии системы.
+The build manifest specifies Android 6.0 (API 23) as the minimum version and target SDK 32. Compatibility of individual features depends on the system version.
 
-Готовые APK доступны в разделе [GitHub Releases](https://github.com/poul8699/WindowsMobileHome/releases). Это предварительные сборки.
+Ready-to-install APKs are available from [GitHub Releases](https://github.com/poul8699/WindowsMobileHome/releases). These are prerelease builds.
 
-1. Загрузите APK нужного приложения из Releases.
-2. Разрешите установку из выбранного источника Android, если система запросит это.
-3. Установите APK и выберите Windows Mobile Home как домашнее приложение.
-4. При обновлении устанавливайте APK поверх прежней версии с той же подписью, не удаляя приложение.
+1. Download the APK for the desired application from Releases.
+2. Allow installation from the selected Android source if prompted.
+3. Install the APK and choose Windows Mobile Home as your home application.
+4. To update, install the APK over the previous version with the same signing certificate, without uninstalling the app.
 
-Для локальной разработки используется Windows-билдер `BUILD_APK.cmd`, JDK 17+ и Android SDK. Исходный код приложения и ключ подписи не входят в комплект документации.
+Local development uses the Windows builder `BUILD_APK.cmd`, JDK 17+ and the Android SDK. Application source code and signing keys are not included in the documentation package.
 
-## Статус разработки
+## Development status
 
-Версия 0.4.17 содержит плавный переход из карусели SPB, ограничение наклона и доработанную Color Glass. Проверка на Android-устройстве ещё необходима.
+Version 0.4.17 includes a smooth transition out of the SPB carousel, a vertical tilt limit and improved Color Glass styling. Android device testing is still needed.
 
-Неофициальный проект, не связанный с Microsoft, Sony Ericsson, Samsung или SPB. Названия использованы для обозначения исторических интерфейсов. Права на сторонние материалы принадлежат их правообладателям; условия распространения ресурсов и исходного кода требуют отдельной проверки.
-
-## English overview
-
-Windows Mobile Home is an independent mobile-interface preservation project. It recreates historical home screens for Android, inspired by Windows Mobile, Xperia X-Panels, Samsung Omnia II TouchWiz and SPB Shell 3D. It offers twelve main themes, ten Xperia X2 panels, configurable animated TileWave tiles, seven shared icon packs, media controls, profiles and performance settings. The SPB screenshots above were captured from the browser preview of the actual project, with demo data. Windows Mobile and Samsung previews are source-based reconstructions, not device screenshots. Native Android screenshots are still needed; APK builds are distributed through GitHub Releases.
+This is an unofficial project unaffiliated with Microsoft, Sony Ericsson, Samsung or SPB. Names identify historical interfaces. Third-party materials belong to their respective rights holders; distribution terms for resources and source code require separate review.

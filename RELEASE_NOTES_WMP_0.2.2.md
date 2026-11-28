@@ -1,7 +1,7 @@
-# Windows Media Player Mobile 0.2.2 — предварительная сборка
+# Windows Media Player Mobile 0.2.2 — prerelease
 
-Отдельное Android-приложение проекта сохранения исторических мобильных интерфейсов. Может использоваться с Windows Mobile Home; музыкальные виджеты лаунчера поддерживают взаимодействие с плеером.
+A separate Android application within the historical mobile interface preservation project. It can be used with Windows Mobile Home; the launcher's music widgets support interaction with this player.
 
-Скачайте APK и установите его отдельно от лаунчера. При обновлении ранее установленного плеера необходима совпадающая подпись. Совместимость и полный набор функций этой сборки требуют проверки на устройстве. Контрольная сумма APK — в SHA256SUMS.txt.
+Download the APK and install it separately from the launcher. Updating a previously installed player requires a matching signing certificate. Compatibility and the complete feature set of this build require device testing. The APK checksum is provided in `SHA256SUMS.txt`.
 
-Независимый неофициальный проект, не связанный с Microsoft. Права на сторонние материалы принадлежат их правообладателям.
+An independent, unofficial project unaffiliated with Microsoft. Third-party materials belong to their respective rights holders.
